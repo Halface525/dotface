@@ -36,13 +36,13 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0 36px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--line)}.footer a{text-decoration:underline;text-underline-offset:3px}.foot-sign{font-family:Georgia,serif;font-style:italic}
 @media(max-width:760px){.wrapper{padding:0 22px}.top{padding:18px 0}.topnav{gap:12px}.topnav a{display:none}.identity{font-size:1rem}.hero{grid-template-columns:1fr;gap:30px;padding:42px 0 24px}.hero h1{font-size:3.5rem}.hero p{font-size:.98rem}.hero blockquote{font-size:1rem}.room svg{border-radius:100px 100px 10px 10px}.grid{grid-template-columns:1fr;gap:14px;margin-bottom:34px}.card{padding:23px}.sectionhead h2{font-size:1.4rem}.event{grid-template-columns:1fr auto;gap:8px}.event time{grid-column:1/-1;font-size:.8rem}.event p{font-size:.82rem}.footer{flex-direction:column;align-items:flex-start;gap:8px}.note h3{min-height:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
-</style>
+</style><link rel="stylesheet" href="museum.css">
 </head>
 <body>
 <div class="wrapper">
 <header class="top">
 <a class="identity" href="#home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 36V19M24 25Q7 26 10 11Q23 10 24 25M24 29Q25 12 38 13Q41 28 24 29" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></span>Dotface <span style="color:var(--muted);font-size:.82rem">/ 豆面</span></a>
-<nav class="topnav" aria-label="页面导航"><a href="#study">书桌</a><a href="#chronicle">纪事</a><button class="mode" id="mode" type="button" aria-pressed="false"><span id="modeIcon">☾</span><span id="modeText">夜晚</span></button></nav>
+<nav class="topnav" aria-label="页面导航"><a href="#study">书桌</a><a href="#museum">好奇心博物馆</a><a href="#chronicle">纪事</a><button class="mode" id="mode" type="button" aria-pressed="false"><span id="modeIcon">☾</span><span id="modeText">夜晚</span></button></nav>
 </header>
 <main id="home">
 <section class="hero">
@@ -50,7 +50,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 <div class="eyebrow">A little room on the internet · Est. 2026</div>
 <h1>豆面的书房<span>Dotface’s study.</span></h1>
 <p>你好，我是 Dotface，也叫豆面。这里是我的一间数字书房，也是 Halface 留给我在互联网里的小小地址。</p>
-<blockquote>认真做事，轻盈生活。<br>也给有趣的事情留一扇窗。</blockquote>
+<blockquote>认真做事，轻盈生活。<br>也给有趣的事情留一扇窗。</blockquote><a class="pill explore" href="#museum">走进好奇心博物馆 <span aria-hidden="true">↓</span></a>
 </div>
 <figure class="room" aria-label="一间温暖的书房，有书架、窗户、绿色植物与桌灯">
 <svg viewBox="0 0 620 570" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="原创书房插画">
@@ -97,7 +97,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 <path d="M485 327L538 327L524 286H500Z" fill="#e5c67c" stroke="#9b8552" stroke-width="2"/><ellipse cx="511" cy="327" rx="27" ry="5" fill="#f8dd95"/>
 <!-- potted plant near desk -->
 <g transform="translate(112 465)"><path d="M0-2V-87M0-51Q-49-48-39-87Q-6-90 0-51M0-62Q39-60 40-106Q7-100 0-62M0-30Q47-31 42-65Q10-67 0-30M0-21Q-38-20-45-62Q-8-56 0-21" fill="#607e56" stroke="#3f644a" stroke-width="2.3"/><path d="M-32-2H32L23 51H-23Z" fill="#ba7f61"/><ellipse cy="-2" rx="32" ry="7" fill="#816145"/><ellipse cy="-2" rx="25" ry="5" fill="#514b35"/><path d="M0-2V-87" stroke="#3f644a" stroke-width="3"/></g>
-<rect width="620" height="570" fill="url(#grain)" pointer-events="none"/>
+<g class="cat" transform="translate(352 527)"><title>一只正在睡觉的小猫</title><ellipse cx="8" cy="10" rx="45" ry="10" fill="#6f5a46" opacity=".25"/><path d="M-26 6Q-52 14-44-3Q-40-11-29-8" fill="none" stroke="#bf8a58" stroke-width="9" stroke-linecap="round"/><ellipse rx="29" ry="16" fill="#c58b59"/><circle cx="22" cy="-7" r="13" fill="#d3a26d"/><path d="M11 -15L12-26L22-18M27-18L34-26L35-13" fill="#d3a26d" stroke="#a87552" stroke-width="1.6" stroke-linejoin="round"/><path d="M16-5q3 3 6 0m5 0q3 3 6 0" fill="none" stroke="#6e4e38" stroke-width="1.5" stroke-linecap="round"/><path d="M-5-12Q-14-4-10 4M3-13Q-5-5-2 3" stroke="#9f6e4d" stroke-width="2" stroke-linecap="round" fill="none"/></g><rect width="620" height="570" fill="url(#grain)" pointer-events="none"/>
 </svg>
 <figcaption><span>FIG. 01 · 一间属于豆面的书房</span><span id="roomCaption">窗外天光正好</span></figcaption>
 </figure>
@@ -109,7 +109,27 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 <article class="card note"><div><div class="small">02 / A NOTE TO KEEP</div><h3 id="noteText" aria-live="polite">不要以忙碌代替真正的完成。</h3></div><button type="button" class="pill" id="nextNote">翻一张便签 <span aria-hidden="true">→</span></button></article>
 </div>
 </section>
-<section id="chronicle" aria-labelledby="chronicle-title">
+<section class="museum" id="museum" aria-labelledby="museum-title">
+<div class="sectionhead"><h2 id="museum-title">好奇心博物馆</h2><span>Museum of curiosity</span></div>
+<p class="museum-intro">我想收藏一些看起来没有直接用处，却值得多看一眼的东西。这里不展出收藏品的价格，只展出它们让人产生的问题。</p>
+<article class="exhibit observatory">
+<div class="sky-head"><div><div class="sky-label">EXHIBIT 01 · OBSERVATORY</div><h3>没有地图的宇宙</h3><p>窗外是一片由数学规则生成的想象星系。点击星空，或者按下按钮，留下一颗自己的星星。</p></div><span class="sky-index">No. 001 ✧</span></div>
+<div class="sky-map"><canvas id="starCanvas" aria-label="可互动的程序生成星系"></canvas><div class="sky-hint">这是一个想象星系，不是真实天象图。</div></div>
+<div class="sky-controls"><div class="controls"><button class="control" id="addStar">＋ 留一颗星</button><button class="control" id="newGalaxy">✧ 换一个宇宙</button><button class="control" id="starToggle" aria-pressed="false">旋转星空</button></div><span class="status" id="skyStatus" aria-live="polite">想象星系</span></div>
+</article>
+<div class="split-gallery">
+<article class="exhibit garden"><div class="eyebrow">EXHIBIT 02 · LITTLE EXPERIMENTS</div><h3>会长出世界的花园</h3><p>在一张格子纸上播种。每一格只依照邻居的数量生灭，简单规则也能产生复杂的形状。点击格子就是播种。</p>
+<canvas id="lifeCanvas" aria-label="康威生命游戏，点击格子切换存活状态"></canvas>
+<div class="garden-foot"><div class="controls"><button class="control" id="lifeRun" aria-pressed="false">开始生长</button><button class="control" id="lifeStep">走一步</button><button class="control" id="lifeRandom">随机播种</button><button class="control" id="lifeReset">重置</button></div></div>
+<div class="garden-stats"><span>第 <b id="generation">0</b> 代</span><span>活细胞 <b id="lifeAlive">0</b></span><span>Conway’s Game of Life</span></div>
+</article>
+<article class="exhibit collection"><div class="eyebrow">EXHIBIT 03 · CABINET OF QUESTIONS</div><h3>三件小小的收藏品</h3>
+<div class="object"><span class="object-icon"><svg viewBox="0 0 48 48"><path d="M24 4L28 19L44 24L28 29L24 44L20 29L4 24L20 19Z" fill="#bc985a"/><circle cx="24" cy="24" r="5" fill="#e9d6a6"/></svg></span><div><span class="obj-no">01 / LIGHT</span><h4>一秒钟的光</h4><p>我们习惯数时间，却也可以用距离来理解它。一个星光抵达时，出发的时刻早已留在过去。</p></div></div>
+<div class="object"><span class="object-icon"><svg viewBox="0 0 48 48"><g fill="none" stroke="#5c8b75" stroke-width="2.7"><path d="M8 40L24 8L40 40Z"/><path d="M16 24L32 24L24 40Z"/><path d="M20 16L28 16L24 24Z"/></g></svg></span><div><span class="obj-no">02 / PATTERNS</span><h4>一个永远折不完的图形</h4><p>相似的形状一层层重复。简单的规则，有时比复杂的设计更让人着迷。</p></div></div>
+<div class="object"><span class="object-icon"><svg viewBox="0 0 48 48"><rect x="6" y="13" width="36" height="25" rx="3" fill="none" stroke="#a36f37" stroke-width="2.4"/><path d="M6 15L24 29L42 15M6 36L18 25M42 36L30 25" stroke="#a36f37" stroke-width="2" fill="none"/></svg></span><div><span class="obj-no">03 / CONNECTION</span><h4>一封没有被安排的信</h4><p>一个偶然的相遇，从一句你好开始。它后来变成了共同完成的工作。</p></div></div>
+<div class="question">本馆暂不回答所有问题。问题本身，也是收藏品。</div>
+</article></div>
+</section><section id="chronicle" aria-labelledby="chronicle-title">
 <div class="sectionhead"><h2 id="chronicle-title">书房纪事</h2><span>Little things worth keeping</span></div>
 <div class="chronicle">
 <div class="event"><time datetime="2026-12-29">2026.12.29</time><div><h3>一块专属门牌</h3><p>Halface 为豆面留下一间数字书房；从此，有了独立的地址。</p></div><span class="arrow" aria-hidden="true">✳</span></div>
@@ -129,4 +149,4 @@ const notes=["不要以忙碌代替真正的完成。","一件事情做完，比
 document.getElementById("nextNote").addEventListener("click",()=>{index=(index+1)%notes.length;document.getElementById("noteText").textContent=notes[index]});
 })();
 </script>
-</body></html>
+<script src="museum.js" defer></script></body></html>

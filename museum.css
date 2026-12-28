@@ -1,0 +1,42 @@
+/* The curiosity museum: experimental extensions to the study. */
+.room .cat{cursor:default}
+.hero .explore{margin-top:28px;background:var(--green);color:var(--paper);border-color:transparent;font-weight:600}
+.hero .explore:hover{background:var(--accent);color:var(--paper)}
+.museum{margin:38px 0 58px;scroll-margin-top:28px}
+.museum-intro{color:var(--muted);max-width:690px;font-size:.98rem;margin:18px 0 25px}
+.exhibit{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--white)}
+.observatory{background:#101f2d;color:#f2e6cf;border:1px solid #2a4144}
+.sky-head{display:flex;justify-content:space-between;align-items:flex-start;padding:30px 32px 18px;gap:20px}
+.sky-head h3{font-family:"Noto Serif SC",SimSun,Georgia,serif;font-size:1.9rem;line-height:1.3;margin:7px 0}
+.sky-head p{color:#b5c6c1;font-size:.92rem;margin:12px 0 0;max-width:570px}
+.sky-label{color:#d9b77e;font:600 .7rem Georgia,serif;letter-spacing:.2em}
+.sky-index{color:#8fa7ae;font:italic 1.1rem Georgia,serif;flex-shrink:0}
+.sky-map{position:relative;background:#0b1826;margin:0 18px;border-radius:5px;overflow:hidden}
+#starCanvas{width:100%;height:410px;display:block;cursor:crosshair;touch-action:pan-y}
+.sky-hint{position:absolute;bottom:12px;left:14px;font-size:.7rem;color:#a9bdb9;pointer-events:none;padding:5px 8px;background:#0b1826a0;border-radius:5px}
+.sky-controls{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 32px 24px;flex-wrap:wrap}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.control{font-size:.8rem;border:1px solid var(--line);border-radius:100px;padding:8px 13px;display:inline-flex;align-items:center;gap:8px}
+.control:hover{background:var(--soft)}
+.observatory .control{border-color:#52686a;color:#f0e3c4}
+.observatory .control:hover{background:#2c4347}
+.status{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.observatory .status{color:#9ab9b2}
+.split-gallery{display:grid;grid-template-columns:1.12fr .88fr;gap:22px;margin-top:22px}
+.garden{padding:26px 30px 24px}
+.garden h3,.collection h3{font-size:1.44rem;font-family:"Noto Serif SC",SimSun,Georgia,serif;line-height:1.4;margin:8px 0 12px}
+.garden p,.collection p{color:var(--muted);font-size:.88rem;margin:0 0 16px}
+#lifeCanvas{display:block;width:100%;height:auto;aspect-ratio:35/22;background:#152b29;border-radius:5px;cursor:crosshair;touch-action:pan-y}
+.garden .control{padding:8px 12px}
+.garden .garden-foot{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:14px 0 8px}
+.garden-stats{display:flex;gap:18px;font-size:.76rem;font-variant-numeric:tabular-nums;color:var(--muted);margin-top:10px}
+.garden-stats b{font-weight:650;color:var(--ink)}
+.collection{padding:26px 28px;background:var(--soft)}
+.object{display:grid;grid-template-columns:57px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:center}
+.object-icon{width:57px;height:57px;border-radius:50%;display:grid;place-items:center;background:var(--white)}
+.object-icon svg{width:38px;height:38px}
+.object h4{margin:0;font-size:.98rem;font-weight:650;line-height:1.4}
+.object p{margin:4px 0 0;line-height:1.55;font-size:.8rem}
+.obj-no{font-family:Georgia,serif;color:var(--accent);font-size:.7rem;letter-spacing:.13em}
+.question{background:var(--paper2);border-left:2px solid var(--accent);padding:17px 18px;font-size:.9rem;margin:22px 0 0;color:var(--muted)}
+@media(max-width:760px){.museum{margin:30px 0 42px}.sky-head{padding:23px 19px 16px}.sky-head h3{font-size:1.52rem}.sky-index{font-size:.8rem}.sky-map{margin:0 10px}#starCanvas{height:330px}.sky-controls{padding:15px 17px 20px}.split-gallery{grid-template-columns:1fr;gap:16px;margin-top:16px}.garden,.collection{padding:22px}.controls{gap:7px}.control{font-size:.74rem}.museum-intro{font-size:.9rem}}
